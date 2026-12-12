@@ -1,5 +1,17 @@
 [
   {
+    "title": "PHD Applications",
+    "date": "2026-12-11",
+    "excerpt": "Hello everyone. It's been a while since the last update.",
+    "featured": true,
+    "content": [
+      "I've completed PhD applications to 6 out of the 11 schools I'm applying to. I don't want to say anything that would jinx it, but hopefully by this time next year I will be back in California.\n",
+      "You like that formatting? I'll start using newlines too. I learned how to use a video editing software called ShotCut recently, so I might make some hiking videos if I have the time.\n",
+      "Also, I've made a pop up HUD for my Arch Linux environment, which I still haven't backed up by the way. It's pretty bad practice, but I don't really see the need to with my current setup. All of my important things are on Github anyways.\n",
+      "Thats about it for everything. My birthday was very nice since I hung out with my friends and got amazing presents. Not sarcastically either, they were actually really great presents. Thank you for reading."
+    ]
+  },
+  {
     "title": "CPS Honors 299 Framework Project",
     "date": "2026-09-18",
     "excerpt": "This is a quick blog post about the Creativity Framework Project.",
