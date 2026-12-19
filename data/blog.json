@@ -1,5 +1,19 @@
 [
   {
+    "title": "Japan Trip",
+    "date": "2026-12-19",
+    "excerpt": "Flying home and straight to Japan",
+    "featured": true,
+    "content": [
+      "After completing all of my PhD applications and finally finishig my last exams, I really feel liberated. Its so nice to be able to look back on your exams and go \"Yeah I definetly could have done better there\", but\n",
+      "at least I'm done. As mentioned in the title, I'm going to Japan over winter break, and I've finished up my recent work on cleaning the INT6 research project up so that there is more of a easy to follow reasoning for performing the research\n",
+      ", as well as more measured results in the Zynq7000, as there are recorded CPU to FPGA and FPGA to CPU transfer times which allow me to actual show through simulated inference the benefit of INT6 and the CPU-FPGA setup for INT6 inference.\n",
+      "Other than that, I'm super excited to be going on a trip with just my friend instead of my family. I'm especially looking forward to going to Japanese escape rooms and also Kiwame Asakusa for an interesting non main brand watch, as well\n",
+      "as some manga cafe and hiking. I'm not sure if we will actually go hiking but I really want to go to a very interesting one. I might buy some clothes just because it's cheaper there are there are some brands that might be interesting to see\n",
+      "but overall it'll be a great trip. Maybe even a local board game or something interesting would be good to get. Thank you for reading."
+    ]
+  },
+  {
     "title": "PHD Applications",
     "date": "2026-12-11",
     "excerpt": "Hello everyone. It's been a while since the last update.",
